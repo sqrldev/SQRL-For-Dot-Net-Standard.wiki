@@ -13,7 +13,7 @@ services.AddAuthentication(options =>
                 options.LogoutPath = "/SignOut";
                 options.ExpireTimeSpan = TimeSpan.FromHours(3);
             })
-.AddSqrl(options =>
+            .AddSqrl(options =>
             {
                 options.CheckMillieSeconds = 60;
                 options.CreateUser = SqrlCreateUser;
