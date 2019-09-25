@@ -23,4 +23,4 @@ dotnet add package SqrlForNet --version 0.1.0
 ```
 
 ## Now it's installed
-Ok so you have it installed that's grate you will now want to take a look at the quick setup page
+Ok so you have it installed that's grate you will now want to take a look at the Stateless Setup page
