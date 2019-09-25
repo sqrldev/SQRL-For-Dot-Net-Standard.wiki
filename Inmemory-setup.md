@@ -26,3 +26,6 @@ services.AddAuthentication(options =>
 You might have ```services.AuthenticationScheme``` already and maybe the cookies part. The main bit is the AddSqrl method this tells Asp.net to wire up the middleware ready to be used it also sets up the options which we will talk about one by one now.
 
 ## The Options
+The above code shows how you can setup the options. All but the CheckMillieSeconds option are required.
+
+- CheckMillieSeconds: is used to specify tge number of milliseconds a logib page will wait to poll to see if a login was a success
